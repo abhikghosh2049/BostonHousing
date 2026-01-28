@@ -111,3 +111,4 @@ This project is licensed under the **BSD-3-Clause License**.
 
 Created by **Abhik Ghosh**  
 GitHub: https://github.com/abhikghosh2049
+Email: abhik2018ghosh@gmail.com
